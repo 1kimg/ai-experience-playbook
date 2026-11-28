@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 经验手册</title>
+<meta name="description" content="和 AI 一起干活时验证过、能重复用的方法。">
+<style>
+  :root{
+    --paper:#f6f3ec;
+    --ink:#17161a;
+    --ink-soft:#5d5a54;
+    --rule:#d9d3c6;
+    --accent:#a8412a;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,"Segoe UI",sans-serif;
+    font-size:17px;
+    line-height:1.8;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px 96px;}
+  .eyebrow{
+    font-size:12px;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--accent);margin:64px 0 28px;
+  }
+  h1,h2,h3{
+    font-family:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,serif;
+    font-weight:600;letter-spacing:.01em;
+  }
+  h1{font-size:38px;line-height:1.32;margin:0 0 20px;}
+  .lede{font-size:18px;color:var(--ink-soft);margin:0 0 48px;max-width:34em;}
+  hr{border:0;border-top:1px solid var(--rule);margin:56px 0;}
+  h2{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);
+     font-family:inherit;font-weight:600;margin:0 0 20px;}
+  .list{list-style:none;margin:0;padding:0;}
+  .list li{border-top:1px solid var(--rule);}
+  .list li:last-child{border-bottom:1px solid var(--rule);}
+  .list a{
+    display:block;padding:22px 0;color:inherit;text-decoration:none;
+    transition:padding-left .18s ease,color .18s ease;
+  }
+  .list a:hover,.list a:focus{padding-left:12px;color:var(--accent);}
+  .list .t{font-size:20px;font-weight:600;display:block;margin-bottom:4px;
+           font-family:"Songti SC","Noto Serif SC",Georgia,serif;}
+  .list .d{font-size:15px;color:var(--ink-soft);line-height:1.6;}
+  .num{
+    font-size:12px;color:var(--accent);letter-spacing:.14em;
+    display:block;margin-bottom:6px;
+  }
+  .principles{counter-reset:p;list-style:none;margin:0;padding:0;}
+  .principles li{
+    counter-increment:p;position:relative;padding:0 0 24px 44px;margin:0;
+  }
+  .principles li::before{
+    content:counter(p,decimal-leading-zero);
+    position:absolute;left:0;top:2px;font-size:13px;color:var(--accent);
+    letter-spacing:.06em;
+  }
+  .principles strong{display:block;margin-bottom:2px;}
+  .principles span{color:var(--ink-soft);font-size:15px;line-height:1.7;}
+  footer{margin-top:72px;padding-top:24px;border-top:1px solid var(--rule);
+         font-size:13px;color:var(--ink-soft);line-height:1.9;}
+  footer a{color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px;}
+  @media (max-width:560px){
+    .wrap{padding:0 18px 64px;}
+    h1{font-size:30px;}
+    .lede{font-size:17px;}
+    .eyebrow{margin-top:44px;}
+    body{font-size:16px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="eyebrow">AI 经验手册</p>
+
+  <h1>把一件事拆成<br>能执行的零件</h1>
+
+  <p class="lede">
+    我做 AI 视频、AI 漫画、AI 网站，也做单片机和通信电路。
+    这个手册只放跨项目能复用的东西：怎么拆、怎么校验、哪里会崩。
+    每条都标了验证到什么程度。
+  </p>
+
+  <h2>四份文档</h2>
+  <ul class="list">
+    <li>
+      <a href="01-方法论/01-AI视频七维分镜.md">
+        <span class="num">01 / 方法论</span>
+        <span class="t">AI 视频七维分镜</span>
+        <span class="d">一个镜头拆成七个互相独立的维度，缺哪一维，成片就在哪一维崩。附四道自检题。</span>
+      </a>
+    </li>
+    <li>
+      <a href="01-方法论/02-网站复刻四步法.md">
+        <span class="num">02 / 方法论</span>
+        <span class="t">网站复刻四步法</span>
+        <span class="d">先统计不审美：数清字号、间距、颜色，再动手。附模板味反模式清单。</span>
+      </a>
+    </li>
+    <li>
+      <a href="02-实测/03-AI图片元数据现状.md">
+        <span class="num">03 / 实测</span>
+        <span class="t">AI 图片还剩下多少生成参数</span>
+        <span class="d">抽样三百多张本地 AI 图，看还能不能读回提示词和种子。最高的一组只剩两成。</span>
+      </a>
+    </li>
+    <li>
+      <a href="03-避坑/04-AI协作避坑清单.md">
+        <span class="num">04 / 避坑</span>
+        <span class="t">AI 协作避坑清单</span>
+        <span class="d">十条真踩过的坑：说成功其实没做、把工具截断的覆盖率当真相、全量暂存制造几 GB 垃圾。</span>
+      </a>
+    </li>
+  </ul>
+
+  <hr>
+
+  <h2>三条原则</h2>
+  <ol class="principles">
+    <li>
+      <strong>对话完立刻落地</strong>
+      <span>聊天记录会滚走，文件不会。想到的东西当场变成一个文件，哪怕只有三行。</span>
+    </li>
+    <li>
+      <strong>先粗后细</strong>
+      <span>先扔进杂物筐，回头再分类。因为追求一步到位而不动手，等于什么都没留下。</span>
+    </li>
+    <li>
+      <strong>一条内容只有一个主位置</strong>
+      <span>别复制三份到处放，用索引和链接指过去。复制出来的三份，迟早三份都不对。</span>
+    </li>
+  </ol>
+
+  <footer>
+    这个站点由 GitHub Pages 托管，内容与同仓库的 Markdown 一一对应。<br>
+    想看原始文件：<a href="https://github.com/1kimg/ai-experience-playbook">github.com/1kimg/ai-experience-playbook</a>
+  </footer>
+
+</div>
+</body>
+</html>
